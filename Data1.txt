@@ -1,1 +1,2 @@
-This file is used to learn basic operation on git
+This file is used to learn basic operation on git.
+Making some modification in the current file.
